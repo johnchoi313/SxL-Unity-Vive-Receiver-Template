@@ -6,7 +6,7 @@ Drive up to four cubes in the MM127 room from a separate tracker application. Un
 
 ## First run
 
-1. Add the repository root to Unity Hub using Unity **6000.0.65f1**. Open [Spatial Experience Lab](Assets/Scenes/Spatial%20Experience%20Lab.unity).
+1. Add the repository root to Unity Hub using Unity **6000.7.1f1**. Open [Spatial Experience Lab](Assets/Scenes/Spatial%20Experience%20Lab.unity).
 2. Find **UDP Receiver** and **Vive Streamer Manager**. The manager maps four player slots to four cube transforms. Press Play and look for `Receiver Started!` in the Console.
 3. Send the test packet below or start the tracker application. Inspect **Player 1 Cube** to verify that its world position changes.
 
